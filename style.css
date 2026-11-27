@@ -1,0 +1,200 @@
+.flag {
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 2 / 1;
+    display:grid;
+    grid-template-rows: 16fr 1fr 16fr 1fr 16fr;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px #102c3433;
+    position: relative;
+}
+
+/* Flag button */
+.flag button {
+    width: 100%;
+    padding: 0;
+    border: none;
+    cursor:pointer;
+}
+
+/* Ko'k */
+.blue {
+    display: block;
+    width: 100%;
+    height: 96%;
+    background-color: #0099b5;
+    border: none;
+    cursor: pointer;
+}
+
+/* Qizil */
+.red {
+    display: block;
+    width: 100%;
+    height: 96%;
+    background-color: #ce1126;
+    border: none;
+    cursor: pointer;
+}
+
+/* Oq */
+.white {
+    display: block;
+    width: 100%;
+    height: 96%;
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+/* Yashil */
+.green {
+    display: block;
+    width: 100%;
+    height: 96%;
+    background-color: #1eb53a;
+    border: none;
+    cursor: pointer;
+}
+
+/* Yarim oy */
+.flag .moon {
+  position: absolute;
+  top: 4%;
+  left: 3.3%;
+  width: 12%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: white;
+  overflow: hidden;
+}
+
+.flag .moon::after {
+  content: "";
+  position: absolute;
+  top: -5%;
+  left: 23%;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #0099b5;
+}
+
+/* 12 yulduz */
+.flag .stars {
+  position: absolute;
+  top: 4%;
+  left: 17%;
+  width: 18%;
+  height: 24%;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.flag .star {
+  background: transparent;
+  color: white;
+  font-size: clamp(10px, 2.5vw, 20px);
+  line-height: 1;
+}
+
+.star:nth-child(1) {
+  grid-column: 3;
+}
+
+.star:nth-child(4) {
+  grid-column: 2;
+}
+
+body {
+  margin: 0;
+  background: #f4f8f7;
+  color: #102c34;
+  font-family: system-ui, sans-serif;
+}
+
+.container {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.site-header {
+  padding: 20px 0;
+  background: #102c34;
+  color: white;
+  font-weight: 700;
+}
+
+.hero {
+  padding: 48px 0 28px;
+}
+
+.hero h1 {
+  margin: 8px 0 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  line-height: 1.05;
+}
+
+.hero p {
+  margin: 0;
+  color: #49616a;
+}
+
+.hero .date {
+  color: #236456;
+  font-weight: 700;
+}
+
+.explore {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  align-items: start;
+  gap: 24px;
+  padding-bottom: 32px;
+}
+
+.flag-card,
+.info-card {
+  padding: 22px;
+  border: 1px solid #dce8e6;
+  border-radius: 22px;
+}
+
+.flag-card {
+  background: #e8f1ef;
+}
+
+.flag-card .flag {
+  max-width: none;
+}
+
+.info-card {
+  background: white;
+  border-top: 5px solid #0099b5;
+}
+
+.info-card h2 {
+  margin: 0 0 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.info-card p {
+  margin: 0;
+  color: #49616a;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .explore {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .hero {
+    padding-top: 32px;
+  }
+}
